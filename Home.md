@@ -1,5 +1,5 @@
 ## **### Welcome to the EncryptPad wiki! **
 
-### Keep track of your passwords, secret information and any text you don't want stolen. You CANNOT brute force these encryptions; if you use a generated encryption key (in advanced settings). As it would likely take years to an infinite amount of time or possibly a quantum computer although I doubt even they could brute force this. 
-
-EncryptPad is a very powerful encryption notebook application, it currently is still in the works. Multilayer encryption is on it's way and a socket server for chats will be soon an option, the project will remain open source for the time being, but I may decide to sell it eventually, rights reserved unless used for creative or learning applications, under no circumstance may this be sold in it's current state or modified.
+###  Keep track of your passwords, secret information and any text you don't want stolen. You CANNOT brute force these encryptions; if you use a generated encryption key (in advanced settings). As it would likely take years to an infinite amount of time or possibly a quantum computer although I doubt even they could brute force this. 
+###
+### EncryptPad is a very powerful encryption notebook application, it currently is still in the works. Multilayer encryption is on it's way and a socket server for chats will be soon an option, the project will remain open source for the time being, but I may decide to sell it eventually, rights reserved unless used for creative or learning applications, under no circumstance may this be sold in it's current state or modified.###
